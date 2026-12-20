@@ -76,33 +76,33 @@ const CONFIG = {
   // ─── LOVE STORY DATA ──────────────────────────────────────────────
   timeline: [
     {
-      date: "The Beginning",
-      title: "First Collision",
-      quote: "A thousand strangers passed. But you — you were different. You looked like a feeling I had forgotten.",
+      date: "Three Years Ago",
+      title: "Our Beginning",
+      quote: "A meeting that felt ordinary at first slowly became the start of a journey I would come to cherish.",
       icon: "✦",
     },
     {
-      date: "First Words",
-      title: "The Message That Changed Everything",
-      quote: "Three words on a screen. And somehow the entire architecture of my life shifted imperceptibly.",
+      date: "The First Year",
+      title: "Learning Each Other",
+      quote: "We shared stories, discovered each other's hearts, and began to understand what it meant to stay.",
       icon: "◈",
     },
     {
-      date: "First Voice",
-      title: "When I Heard You",
-      quote: "Your laugh was the most disorienting thing. I replayed it seventeen times. Accidentally.",
+      date: "The Ups and Downs",
+      title: "Growing Through Every Season",
+      quote: "The difficult moments taught us patience and helped us see how strong kindness and understanding can be.",
       icon: "◉",
     },
     {
-      date: "First Meeting",
-      title: "Time Stopped Here",
-      quote: "You walked in and the ambient noise of the world just... disappeared. Like someone had pressed mute on everything that wasn't you.",
+      date: "The Third Year",
+      title: "Still Choosing Us",
+      quote: "Three years later, every step has meaning — not because the journey was perfect, but because we kept learning together.",
       icon: "✧",
     },
     {
-      date: "Right Now",
-      title: "Every Day After",
-      quote: "I don't believe in fate. But I believe in you. Which, it turns out, is the same thing.",
+      date: "Today",
+      title: "Your Birthday",
+      quote: "Today, I celebrate the man you are, the journey we have shared, and the hope for many meaningful years ahead.",
       icon: "♡",
     },
   ],
@@ -118,12 +118,12 @@ const CONFIG = {
   // Rasio foto ideal: 3:4 (portrait) — misal 600x800px atau 900x1200px
   //
   gallery: [
-    { img: '', caption: "The way you look when you're not looking.", tag: "candid"   },
-    { img: '', caption: "Late nights that turned into mornings.",     tag: "always"  },
-    { img: '', caption: "Your laugh is genuinely a personality.",     tag: "chaos"   },
-    { img: '', caption: "I memorized every version of you.",          tag: "favorite"},
-    { img: '', caption: "Soft hours, golden light, you.",             tag: "ours"    },
-    { img: '', caption: "The version of me that exists near you.",    tag: "best self"},
+    { img: '', caption: "The way he smiles when he doesn't notice.", tag: "candid"   },
+    { img: '', caption: "Three years of late talks and quiet mornings.", tag: "always" },
+    { img: '', caption: "His laughter makes every ordinary moment brighter.", tag: "joy" },
+    { img: '', caption: "I remember every version of him across our journey.", tag: "favorite"},
+    { img: '', caption: "Golden hours that became part of our story.", tag: "ours" },
+    { img: '', caption: "The person I am proud to celebrate today.", tag: "birthday"},
   ],
 };
 
